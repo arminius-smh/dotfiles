@@ -81,7 +81,7 @@
 
     sessionVariables = {
       MONITOR_PRIMARY = "HDMI-A-1";
-      MONITOR_SECONDARY = "DP-3";
+      MONITOR_SECONDARY = "DP-4";
       MONITOR_TERTIARY = "";
     };
   };
@@ -123,11 +123,6 @@
         gaming = {
           enable = true;
           minecraft.enable = true;
-          emulation = {
-            enable = true;
-            wiiu = true;
-            switch = true;
-          };
         };
       };
       zathura.enable = true;

@@ -80,7 +80,7 @@ in
                     Layout = "";
                   };
                   "Groups/0/Items/1" = {
-                    Name = "keyboard-de-ru-translit";
+                    Name = if (systemName == "phoenix") then "keyboard-ru" else "keyboard-de-ru-translit";
                     Layout = "";
                   };
                   "GroupOrder" = {

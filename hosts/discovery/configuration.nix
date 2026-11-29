@@ -61,6 +61,7 @@
       gdk-pixbuf.enable = true;
       niri.enable = true;
       uwsm.enable = true;
+      steam.enable = true;
 
       appimage.enable = true;
       dconf.enable = true;

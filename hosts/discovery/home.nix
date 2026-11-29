@@ -45,6 +45,9 @@
       fladder
       pi-coding-agent
       vagrant
+      wl-mirror
+      acpi
+      libnotify
     ];
 
     pointerCursor = {

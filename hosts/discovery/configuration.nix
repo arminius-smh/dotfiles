@@ -62,6 +62,7 @@
       niri.enable = true;
       uwsm.enable = true;
       steam.enable = true;
+      thunar.enable = true;
 
       appimage.enable = true;
       dconf.enable = true;

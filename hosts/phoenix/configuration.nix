@@ -164,6 +164,8 @@
     xdg.enable = true;
     services = {
       avahi.enable = true;
+      cockpit.enable = true;
+
       udev = {
         enable = true;
         wii.enable = true;
@@ -195,6 +197,7 @@
       gdk-pixbuf.enable = true;
       niri.enable = true;
       uwsm.enable = true;
+      thunar.enable = true;
 
       appimage.enable = true;
       dconf.enable = true;

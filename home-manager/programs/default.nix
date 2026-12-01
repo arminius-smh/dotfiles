@@ -2,41 +2,41 @@
 {
   imports = [
     ./_collections
-    ./thunar
-    ./mpv
-    ./imv
-    ./git
-    ./eza
-    ./feh
-    ./vesktop
-    ./direnv
-    ./bat
-    ./delta
     ./anki
+    ./bat
     ./btop
-    ./rofi
-    ./vlc
-    ./ssh
-    ./kitty
-    ./zsh
-    ./firefox
-    ./lazygit
-    ./neovim
-    ./zathura
     ./cava
+    ./delta
+    ./direnv
+    ./eza
     ./fastfetch
-    ./starship
-    ./obs-studio
-    ./thunderbird
-    ./quickshell
-    ./trezor-suite
-    ./mangohud
+    ./feh
+    ./firefox
+    ./git
     ./heroic
-    ./nwg-displays
-    ./libinput-gestures
-    ./nwg-dock-hyprland
     ./hyprlock
+    ./imv
+    ./kitty
+    ./lazygit
+    ./libinput-gestures
+    ./mangohud
+    ./mpv
+    ./neovim
+    ./nwg-displays
+    ./nwg-dock-hyprland
+    ./obs-studio
+    ./quickshell
+    ./rofi
+    ./ssh
+    ./starship
+    ./thunar
+    ./thunderbird
+    ./trezor-suite
+    ./vesktop
+    ./vlc
     ./waypaper
     ./yazi
+    ./zathura
+    ./zsh
   ];
 }

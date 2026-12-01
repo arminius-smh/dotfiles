@@ -16,6 +16,7 @@
     ./solaar
     ./steam
     ./throne
+    ./thunar
     ./uwsm
     ./virt-manager
     ./wireshark

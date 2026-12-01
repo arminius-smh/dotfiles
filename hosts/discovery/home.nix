@@ -112,6 +112,7 @@
       };
       rofi.enable = true;
       cava.enable = true;
+      thunar.enable = true;
       starship.enable = true;
       btop.enable = true;
       anki.enable = true;
@@ -134,7 +135,6 @@
       # thunderbird.enable = true;
       nwg-displays.enable = true;
       libinput-gestures.enable = true;
-      thunar.enable = true;
       waypaper.enable = true;
       hyprlock.enable = true;
       quickshell.enable = true;

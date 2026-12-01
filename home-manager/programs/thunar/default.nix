@@ -1,7 +1,6 @@
 {
   config,
   lib,
-  pkgs,
   ...
 }:
 let
@@ -13,17 +12,6 @@ in
   };
 
   config = lib.mkIf cfg.enable {
-    home = {
-      packages = with pkgs; [
-        (pkgs.thunar.override {
-          thunarPlugins = with pkgs; [
-            thunar-archive-plugin
-            thunar-media-tags-plugin
-          ];
-        })
-      ];
-    };
-
     xdg = {
       configFile = {
         Thunar = {

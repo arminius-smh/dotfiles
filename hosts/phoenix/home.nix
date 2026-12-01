@@ -73,10 +73,8 @@
       zoom-us
       llama-cpp-rocm
       vagrant
-      android-studio
-      android-studio-tools
-      android-tools
       opencode
+      virt-viewer
     ];
 
     sessionVariables = {
@@ -128,6 +126,7 @@
       zathura.enable = true;
       neovim.enable = true;
       firefox.enable = true;
+      thunar.enable = true;
       ssh.enable = true;
       kitty.enable = true;
       yazi.enable = true;
@@ -161,7 +160,6 @@
       heroic.enable = true;
       mangohud.enable = true;
       nwg-displays.enable = true;
-      thunar.enable = true;
       waypaper.enable = true;
       hyprlock.enable = true;
       quickshell.enable = true;

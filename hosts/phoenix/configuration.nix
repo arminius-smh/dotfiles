@@ -36,6 +36,12 @@
       # Hint electron apps to use wayland
       NIXOS_OZONE_WL = "1";
     };
+    systemPackages = with pkgs; [
+      nfs-utils
+      eza
+      fastfetch
+      gtrash
+    ];
   };
 
   virtualisation = {
@@ -107,7 +113,7 @@
         canTouchEfiVariables = false;
       };
     };
-    supportedFilesystems = [ "ntfs" ];
+    supportedFilesystems = [ "ntfs" "nfs" ];
   };
 
   hardware = {

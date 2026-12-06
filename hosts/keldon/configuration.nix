@@ -32,6 +32,7 @@
     kernel.sysctl = {
       "net.ipv4.ip_forward" = 1;
       "net.ipv6.conf.all.forwarding" = 1;
+      "net.ipv6.conf.all.accept_ra" = 2;
     };
     tmp = {
       cleanOnBoot = true;
@@ -90,6 +91,11 @@
       xserver.enable = true;
       zfs.enable = true;
       pipewire.enable = true;
+      nfs.enable = true;
+      udev = {
+        enable = true;
+        gamecube.enable = true;
+      };
     };
     programs = {
       neovim.enable = true;

@@ -37,6 +37,13 @@ in
             "wireshark"
           ];
         };
+
+        lina = {
+          isSystemUser = true;
+          group = "users";
+          uid = 501; # macos
+          description = "lina";
+        };
       };
     };
   };

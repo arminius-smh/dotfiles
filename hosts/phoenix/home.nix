@@ -104,7 +104,7 @@
         quickshell.enable = true;
         solaar.enable = true;
         # thunderbird.enable = true;
-        vesktop.enable = true;
+        # vesktop.enable = true;
       };
     };
     services = {

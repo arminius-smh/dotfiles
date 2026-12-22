@@ -128,3 +128,7 @@ window-rule {
     exclude title="^Meeting$"
     open-floating true
 }
+window-rule {
+    match app-id="Lichii"
+    open-fullscreen true
+}

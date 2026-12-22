@@ -16,7 +16,8 @@ in
     programs = {
       appimage = {
         enable = true;
-        binfmt = true;
+        # binfmt = true; # doesnt work with dwarfs:
+        # This is not the real AppImage payload, this is a DwarFS AppImage, please use dwarfs to mount it instead
         package = pkgs.appimage-run.override {
           extraPkgs = pkgs: [
             pkgs.libepoxy

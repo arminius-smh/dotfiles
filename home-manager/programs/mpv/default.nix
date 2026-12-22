@@ -32,6 +32,7 @@ in
           deband-iterations = 4;
           deband-threshold = 48;
           deband-range = 24;
+          watch-later-options-remove = "sub-pos";
         };
         scriptOpts = {
           modernz = {

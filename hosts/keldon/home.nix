@@ -14,6 +14,16 @@
     enable = true;
   };
 
+  # https://github.com/LongerHV/nixos-configuration/blob/master/nixos/palantir/home.nix
+  # part of kdeplasma-bigscreen
+  xdg.configFile = {
+    "kwalletrc".text = ''
+      [Wallet]
+      Enabled=false
+      First Use=false
+    '';
+  };
+
   home = {
     username = "armin";
     homeDirectory = "/home/armin";

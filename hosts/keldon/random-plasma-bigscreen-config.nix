@@ -1,4 +1,4 @@
-{ pkgs, ... }: {
+{ lib, pkgs, ... }: {
   # copied from https://github.com/LongerHV/nixos-configuration/blob/f100b28a686888817ef349f0a966c40bed1cb61e/modules/nixos/plasma-bigscreen.nix#L4
   # but works ig?
   services.displayManager = {
@@ -31,6 +31,10 @@
   ];
 
   security.polkit.enable = true;
+  security.pam.services = {
+    login.kwallet.enable = lib.mkForce false;
+    kde.kwallet.enable = lib.mkForce false;
+  };
   services.fwupd.enable = false;
 
   systemd.user = {

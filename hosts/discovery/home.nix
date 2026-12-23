@@ -48,6 +48,8 @@
       wl-mirror
       acpi
       libnotify
+      llama-cpp-vulkan
+      ouch-rar
     ];
 
     pointerCursor = {
